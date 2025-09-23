@@ -15,6 +15,7 @@ pwn.college{g1u9TDIvT7sDN9R57-pIfOmlvWh.QX3YjM1wSNxAzNzEzW}
 ```
 
 ## What I learned
+Learned that invoking just means to type the command and press enter.
 I learnt to invoke my first command,
 I learnt to invoke `whoami`,
 The problem required me to run the command 'hello', which prompted me to the flag.
